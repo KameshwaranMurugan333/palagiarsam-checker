@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>About - Context-Aware Plagiarism Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="/" class="nav-brand">
+                <span class="brand-icon">📝</span>
+                Plagiarism Detector
+            </a>
+            <div class="nav-links">
+                <a href="/" class="nav-link">Home</a>
+                <a href="/about" class="nav-link active">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="about-page">
+            <header class="about-header">
+                <h1>About This Project</h1>
+                <p class="subtitle">Context-Aware Plagiarism Detection for Paraphrased Content</p>
+            </header>
+
+            <section class="about-section">
+                <h2>📋 Project Overview</h2>
+                <p>
+                    The <strong>Context-Aware Plagiarism Detection</strong> system is designed to detect 
+                    plagiarism by analyzing the meaning of text rather than only matching words. Unlike 
+                    traditional plagiarism detection tools that rely on exact word matching, this system 
+                    uses Natural Language Processing (NLP) techniques to identify similarities based on 
+                    context and meaning.
+                </p>
+            </section>
+
+            <section class="about-section">
+                <h2>🎯 Key Features</h2>
+                <div class="features-grid">
+                    <div class="feature-card">
+                        <span class="feature-icon">🔍</span>
+                        <h3>Semantic Analysis</h3>
+                        <p>Analyzes text meaning and context, not just keywords</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">📊</span>
+                        <h3>Multiple Metrics</h3>
+                        <p>Uses cosine similarity, Jaccard index, and n-gram analysis</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">🎨</span>
+                        <h3>Visual Highlighting</h3>
+                        <p>Highlights plagiarized sections for easy identification</p>
+                    </div>
+                    <div class="feature-card">
+                        <span class="feature-icon">⚡</span>
+                        <h3>Fast Processing</h3>
+                        <p>Quick analysis using optimized NLP algorithms</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h2>🛠️ Technology Stack</h2>
+                <div class="tech-stack">
+                    <div class="tech-item">
+                        <strong>Frontend:</strong> HTML, CSS, JavaScript
+                    </div>
+                    <div class="tech-item">
+                        <strong>Backend:</strong> Python with Flask Framework
+                    </div>
+                    <div class="tech-item">
+                        <strong>NLP Library:</strong> NLTK (Natural Language Toolkit)
+                    </div>
+                    <div class="tech-item">
+                        <strong>Text Processing:</strong> Tokenization, Stemming, Stop-word Removal
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h2>📚 How It Works</h2>
+                <div class="how-it-works">
+                    <div class="step">
+                        <div class="step-number">1</div>
+                        <div class="step-content">
+                            <h3>Text Input</h3>
+                            <p>User enters or uploads text through the web interface</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">2</div>
+                        <div class="step-content">
+                            <h3>Preprocessing</h3>
+                            <p>Text is tokenized, stop-words removed, and stemming applied</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">3</div>
+                        <div class="step-content">
+                            <h3>Feature Extraction</h3>
+                            <p>Important features are extracted for semantic analysis</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">4</div>
+                        <div class="step-content">
+                            <h3>Similarity Analysis</h3>
+                            <p>Multiple similarity metrics are calculated against reference texts</p>
+                        </div>
+                    </div>
+                    <div class="step">
+                        <div class="step-number">5</div>
+                        <div class="step-content">
+                            <h3>Results Display</h3>
+                            <p>Similarity score and highlighted matches are presented</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section class="about-section">
+                <h2>👥 Target Users</h2>
+                <ul class="user-list">
+                    <li><strong>Students:</strong> Check assignments and projects before submission</li>
+                    <li><strong>Teachers/Professors:</strong> Verify originality of student work</li>
+                    <li><strong>Content Writers:</strong> Ensure content originality</li>
+                    <li><strong>Educational Institutions:</strong> Maintain academic integrity</li>
+                </ul>
+            </section>
+
+            <section class="about-section project-info">
+                <h2>📖 Project Information</h2>
+                <div class="info-card">
+                    <p><strong>Name:</strong> V. Visalakshi</p>
+                    <p><strong>Roll No:</strong> 23105247</p>
+                    <p><strong>Class:</strong> B.C.A</p>
+                    <p><strong>Project Guide:</strong> Dr. V. Ragavendra</p>
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Context-Aware Plagiarism Detection System | Powered by NLP & NLTK</p>
+        <p class="footer-credit">Project by V. Visalakshi | Guide: Dr. V. Ragavendra</p>
+    </footer>
+</body>
+</html>

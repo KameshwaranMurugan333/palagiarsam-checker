@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Context-Aware Plagiarism Detection</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-content">
+            <a href="/" class="nav-brand">
+                <span class="brand-icon">📝</span>
+                Plagiarism Detector
+            </a>
+            <div class="nav-links">
+                <a href="/" class="nav-link active">Home</a>
+                <a href="/about" class="nav-link">About</a>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <header class="hero">
+            <h1>Context-Aware Plagiarism Detection</h1>
+            <p class="subtitle">Detect paraphrased content using advanced NLP techniques</p>
+        </header>
+
+        <div class="main-content">
+            <div class="input-section">
+                <form id="plagiarism-form" class="check-form">
+                    <div class="form-group">
+                        <label for="text-input">
+                            <span class="label-icon">📄</span>
+                            Enter Text to Check
+                        </label>
+                        <textarea 
+                            id="text-input" 
+                            name="text" 
+                            placeholder="Paste or type the text you want to check for plagiarism..."
+                            rows="10"
+                            required
+                        ></textarea>
+                        <span class="char-count"><span id="char-count">0</span> characters</span>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="reference-input">
+                            <span class="label-icon">📚</span>
+                            Custom Reference Text (Optional)
+                        </label>
+                        <textarea 
+                            id="reference-input" 
+                            name="reference_text" 
+                            placeholder="Optionally paste a specific text to compare against..."
+                            rows="6"
+                        ></textarea>
+                        <p class="help-text">Leave empty to compare against our built-in reference documents.</p>
+                    </div>
+
+                    <button type="submit" class="btn btn-primary" id="check-btn">
+                        <span class="btn-icon">🔍</span>
+                        Check for Plagiarism
+                    </button>
+                </form>
+            </div>
+
+            <div id="results-section" class="results-section hidden">
+                <div class="results-header">
+                    <h2>Analysis Results</h2>
+                    <button class="btn btn-secondary" id="new-check-btn">
+                        <span class="btn-icon">➕</span>
+                        New Check
+                    </button>
+                </div>
+
+                <div class="score-card" id="score-card">
+                    <div class="score-circle">
+                        <svg viewBox="0 0 100 100">
+                            <circle class="score-bg" cx="50" cy="50" r="45"></circle>
+                            <circle class="score-progress" cx="50" cy="50" r="45" id="score-progress"></circle>
+                        </svg>
+                        <div class="score-value" id="score-value">0%</div>
+                    </div>
+                    <div class="score-info">
+                        <h3 id="status-text">Analyzing...</h3>
+                        <p id="status-description">Please wait while we analyze your text.</p>
+                    </div>
+                </div>
+
+                <div class="results-grid">
+                    <div class="result-card">
+                        <h4>Similarity Breakdown</h4>
+                        <div class="metrics-list" id="metrics-list">
+                            <!-- Metrics will be inserted here -->
+                        </div>
+                    </div>
+
+                    <div class="result-card">
+                        <h4>Matched Sources</h4>
+                        <div class="sources-list" id="sources-list">
+                            <!-- Sources will be inserted here -->
+                        </div>
+                    </div>
+                </div>
+
+                <div class="highlighted-section">
+                    <h4>
+                        <span class="label-icon">🔍</span>
+                        Highlighted Analysis
+                    </h4>
+                    <div class="highlight-legend">
+                        <span class="legend-item"><span class="legend-color high"></span> High Similarity</span>
+                        <span class="legend-item"><span class="legend-color medium"></span> Moderate Similarity</span>
+                        <span class="legend-item"><span class="legend-color low"></span> Original Content</span>
+                    </div>
+                    <div class="highlighted-text" id="highlighted-text">
+                        <!-- Highlighted text will be inserted here -->
+                    </div>
+                </div>
+
+                <div class="matched-phrases-section" id="matched-phrases-section">
+                    <h4>
+                        <span class="label-icon">📌</span>
+                        Matching Phrases Found
+                    </h4>
+                    <div class="phrases-list" id="phrases-list">
+                        <!-- Phrases will be inserted here -->
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <footer class="footer">
+        <p>Context-Aware Plagiarism Detection System | Powered by NLP & NLTK</p>
+        <p class="footer-credit">Project by V. Visalakshi | Guide: Dr. V. Ragavendra</p>
+    </footer>
+
+    <div class="loading-overlay hidden" id="loading-overlay">
+        <div class="loading-spinner">
+            <div class="spinner"></div>
+            <p>Analyzing text...</p>
+        </div>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/main.js') }}"></script>
+</body>
+</html>
